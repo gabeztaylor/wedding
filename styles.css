@@ -154,6 +154,12 @@ footer a { padding-block: 10px; }
 .guest-card p:not(.section-label) { color: var(--muted); }
 .guest-card .guest-note { font-size: 14px; }
 .guest-card .button { margin-top: 12px; }
+.guest-guide { grid-template-columns: 3fr 2fr; }
+.guest-guide h3 { margin: 24px 0 8px; font-size: 19px; line-height: 1.4; }
+.guest-guide h3 + p { margin-top: 0; }
+.guest-guide strong, .guest-guide p a { color: var(--text); }
+.guest-guide .button { text-align: center; }
+.guest-guide section:target { outline: 1px solid #dfc27e66; }
 
 .engagement-gallery { padding: 48px 0 16px; }
 .gallery-heading { margin-bottom: 28px; text-align: center; }
@@ -191,7 +197,8 @@ h1, h2, h3, h4, h5, h6 { font-weight: 400; letter-spacing: .025em; }
 .brand-note { font-size: 11px; line-height: 1.6; }
 .form-note { font-size: 13px; }
 
-@media (max-width: 900px) {
+@media (max-width: 1050px) {
+  html { scroll-padding-top: 190px; }
   .site-header { grid-template-columns: minmax(0, 1fr) auto; }
   nav { grid-column: 1 / -1; grid-row: 2; }
 }
@@ -217,6 +224,10 @@ h1, h2, h3, h4, h5, h6 { font-weight: 400; letter-spacing: .025em; }
   .details { grid-template-columns: 1fr; gap: 12px; padding: 20px; }
   .couple-portrait { max-width: 420px; margin-inline: auto; }
   .details-copy { text-align: center; }
+}
+@media (max-width: 560px) {
+  nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
+  nav a { text-align: center; padding: 6px 2px; letter-spacing: .04em; }
 }
 @media (max-width: 460px) {
   .brand-note { display: none; }
